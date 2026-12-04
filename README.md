@@ -4,9 +4,9 @@
 
 SDK Version
 
-Android：3.2.1
+Android：3.4.8
 
-iOS：3.2.1
+iOS：3.4.7
 
 此项目基于jverification-react-native@2.5.5修改调整
 
@@ -67,7 +67,7 @@ require_relative '../node_modules/@react-native-community/cli-platform-ios/nativ
 ·······
 target 'App' do
   # tag为https://github.com/bashen1/JVerification-Specs.git仓库实际tag
-  pod 'JVerification-Specs', :git=> 'https://github.com/bashen1/JVerification-Specs.git', :tag=> '1.1.0'
+  pod 'JVerification-Specs', :git=> 'https://github.com/bashen1/JVerification-Specs.git', :tag=> '1.2.0'
 
   pod 'FBLazyVector', :path => "../node_modules/react-native/Libraries/FBLazyVector"
 ·······
