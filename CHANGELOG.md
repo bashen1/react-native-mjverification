@@ -2,6 +2,11 @@
 
 ## 更新日志
 
+### v2.7.3
+
+- 升级 Android SDK 至 3.4.8
+- 升级 iOS SDK 至 3.4.7
+
 ### v2.7.2
 
 - Android移除无效的init方法
